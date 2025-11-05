@@ -1,0 +1,14 @@
+C:\Users\Dell\Documents\ScriptureMemorizer\ScriptureMemorizerApp\bin\Debug\net9.0\ScriptureMemorizerApp.exe
+C:\Users\Dell\Documents\ScriptureMemorizer\ScriptureMemorizerApp\bin\Debug\net9.0\ScriptureMemorizerApp.deps.json
+C:\Users\Dell\Documents\ScriptureMemorizer\ScriptureMemorizerApp\bin\Debug\net9.0\ScriptureMemorizerApp.runtimeconfig.json
+C:\Users\Dell\Documents\ScriptureMemorizer\ScriptureMemorizerApp\bin\Debug\net9.0\ScriptureMemorizerApp.dll
+C:\Users\Dell\Documents\ScriptureMemorizer\ScriptureMemorizerApp\bin\Debug\net9.0\ScriptureMemorizerApp.pdb
+C:\Users\Dell\Documents\ScriptureMemorizer\ScriptureMemorizerApp\obj\Debug\net9.0\ScriptureMemorizerApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Documents\ScriptureMemorizer\ScriptureMemorizerApp\obj\Debug\net9.0\ScriptureMemorizerApp.AssemblyInfoInputs.cache
+C:\Users\Dell\Documents\ScriptureMemorizer\ScriptureMemorizerApp\obj\Debug\net9.0\ScriptureMemorizerApp.AssemblyInfo.cs
+C:\Users\Dell\Documents\ScriptureMemorizer\ScriptureMemorizerApp\obj\Debug\net9.0\ScriptureMemorizerApp.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Documents\ScriptureMemorizer\ScriptureMemorizerApp\obj\Debug\net9.0\ScriptureMemorizerApp.dll
+C:\Users\Dell\Documents\ScriptureMemorizer\ScriptureMemorizerApp\obj\Debug\net9.0\refint\ScriptureMemorizerApp.dll
+C:\Users\Dell\Documents\ScriptureMemorizer\ScriptureMemorizerApp\obj\Debug\net9.0\ScriptureMemorizerApp.pdb
+C:\Users\Dell\Documents\ScriptureMemorizer\ScriptureMemorizerApp\obj\Debug\net9.0\ScriptureMemorizerApp.genruntimeconfig.cache
+C:\Users\Dell\Documents\ScriptureMemorizer\ScriptureMemorizerApp\obj\Debug\net9.0\ref\ScriptureMemorizerApp.dll
